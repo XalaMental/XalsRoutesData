@@ -1,5 +1,17 @@
 # Xal's Routes Data - Changelog
 
+## 1.3.1 - December 8, 2026
+
+---
+
+I've been picking my way around Forever, and ten herbs wasn't much of a pack. Routes already fills your map with its built-in nodes there, so I only kept the spots it doesn't have - the ones I tripped over myself. That's 107 now, and I'll keep adding as I go. Thanks for being part of the Xal family - happy gathering.
+
+### 🆕 New
+- The WoW: Forever pack has grown from 10 nodes to 107 (94 herbs, 13 ore), all spots Routes' built-in set doesn't have.
+
+### 🔧 Fixed
+- Updated for the current Retail patch.
+
 ## 1.3.0 - November 6, 2026
 
 ---
