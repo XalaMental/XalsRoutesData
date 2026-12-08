@@ -21,11 +21,14 @@ local Brand = addonTable.BrandStyle
 -- ── Update this block every release to match CHANGELOG.md ──────
 -- (no "version" field here on purpose - see note above)
 W.WHATS_NEW = {
-    date = "November 6, 2026",
+    date = "December 8, 2026",
     intro = "Pre-collected gathering node data you can import straight into Xal's Xpedited Routes.",
     sections = {
         { heading = "New", items = {
-            "A data pack for WoW: Forever - a small starter set of 10 herb nodes for now, with more to come as I farm. Hit Import Now below to grab it.",
+            "The WoW: Forever pack has grown from 10 nodes to 107 - spots Routes' built-in set doesn't have.",
+        } },
+        { heading = "Fixed", items = {
+            "Updated for the current Retail patch.",
         } },
     },
 }
