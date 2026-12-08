@@ -1,31 +1,30 @@
 # Xal's Routes Data
 
-Pre-collected gathering node data you can import into Xal's Xpedited Routes.
+Herbs, ore and lumber I've already found, ready to drop onto your own map.
 
-If you never got the chance to farm out a route yourself - or lost your own
-collected nodes to a client crash - Xal's Routes Data lets you import a
-ready-made data pack straight into Routes instead.
+Needs [Xal's Xpedited Routes](https://www.curseforge.com/wow/addons/xals-xpedited-routes). This one only carries the data.
 
-## Features
+## What it does
 
-- Import pre-collected node data directly into Xal's Xpedited Routes with one click.
-- Ships an initial pack of 1,361 gathering nodes across 31 zones - current expansion only for now, no Classic or older-expansion zones yet.
-- Includes a separate pack for WoW: Forever - a small starter set of 10 herb nodes for now, growing as more get farmed. The addon picks the right pack for the client you're on.
-- New data updates are offered right on the What's New splash the moment they land.
+A route is only as good as the nodes it has to work with. Install this next to Routes, press **Import Now**, and my spots join yours. Anything you already have is skipped, so nothing doubles up and nothing of yours is touched.
+
+- **Retail pack:** 1,361 nodes across 31 maps, mostly current-expansion zones.
+- **WoW: Forever pack:** 107 herb and ore spots that Routes' built-in Forever set doesn't have.
+- The addon picks the right pack for the version of the game you're on.
+- The What's New window offers an import button whenever the pack has grown.
+- Nothing is imported until you ask, and the prompt can be switched off.
 
 ## Commands
 
 | Command | What it does |
 |---|---|
-| `/xrd import` | Import the data pack into Xal's Xpedited Routes |
-| `/xrd options` | Open the settings window |
+| `/xrd import` | Adds the pack to your Routes nodes |
+| `/xrd options` | Opens the settings window |
 
 ## Installing
 
-Install from CurseForge, or drop the `XalsRoutesData` folder into
-`World of Warcraft\_retail_\Interface\AddOns\`.
+Install from CurseForge, or drop the `XalsRoutesData` folder into your game's `Interface\AddOns` folder (`_retail_` or `_forever_`).
 
 ## License
 
-All Rights Reserved — see [LICENSE.md](LICENSE.md). The two bundled fonts are
-SIL Open Font License.
+All Rights Reserved, see [LICENSE.md](LICENSE.md). The bundled fonts, Cinzel and Inter, are under the SIL Open Font License.
